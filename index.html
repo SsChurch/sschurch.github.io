@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성서산성교회 | 대구 달서구 이곡동</title>
+<meta name="description" content="성서산성교회에 오신 것을 환영합니다. 주일 오전 11시와 오후 2시에 예배드립니다. 노병우 목사 설교 영상, 예배 시간과 오시는 길을 확인하세요.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="./assets/church.svg">
+<link rel="preload" href="./assets/meadow.webp" as="image">
+<link rel="preload" href="./assets/title.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script src="./sermons.js" defer></script>
+<script src="./main.js" defer></script>
+</head>
+<body id="home">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="youtube" viewBox="0 0 24 24"><path fill="#f3242a" stroke="none" d="M23.45 6.35a3 3 0 0 0-2.12-2.13C19.46 3.7 12 3.7 12 3.7s-7.46 0-9.33.52A3 3 0 0 0 .55 6.35 31 31 0 0 0 0 12a31 31 0 0 0 .55 5.65 3 3 0 0 0 2.12 2.13c1.87.52 9.33.52 9.33.52s7.46 0 9.33-.52a3 3 0 0 0 2.12-2.13A31 31 0 0 0 24 12a31 31 0 0 0-.55-5.65"/><path stroke="none" fill="white" d="M9.6 8.3v7.4l6.3-3.7z"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M9 15l2 2 4-4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="call" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v3q0 3-4 2C10 20 4 14 3 7Q2 3 5 3z"/></symbol>
+</svg>
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+ <div class="wrap bar">
+  <a href="#home" class="brand"><img width="47" height="47" src="./assets/church.svg" alt=""><span><small>대한예수교장로회</small>성서산성교회</span></a>
+  <nav id="nav" aria-label="주요 메뉴">
+   <a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#sermons">설교영상</a><a href="#community">교회소식</a><a href="#visit">오시는 길</a>
+  </nav>
+  <a class="channel" target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCbvEn290SZtXfgBwtXbTUgA" aria-label="성서산성교회 유튜브 채널 새 창"><svg class="icon"><use href="#youtube"/></svg><span>유튜브 채널</span></a>
+  <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<main id="main">
+ <section class="hero" aria-label="환영 인사">
+  <div class="wrap">
+   <p class="intro" lang="en">SEONGSEO SANSEONG CHURCH</p>
+   <h1>하나님의 사랑으로<br>당신을 <em>환영합니다<svg viewBox="0 0 360 28" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc551" d="M2 19C89-4 273-6 357 16L336 15l14 5C252 5 131 11 7 26l14-6z"/></svg></em></h1>
+   <div class="actions">
+    <a class="btn primary" href="#worship"><svg class="icon"><use href="#calendar"/></svg>예배 안내</a>
+    <a class="btn light" href="#visit"><svg class="icon"><use href="#pin"/></svg>오시는 길</a>
+   </div>
+  </div>
+ </section>
+ <section class="wrap sermons" id="sermons">
+  <div class="section-head">
+   <h2>설교 영상</h2>
+   <div class="filters" role="group" aria-label="예배별 설교 필터">
+    <button aria-pressed="true" data-filter="전체">전체</button><button aria-pressed="false" data-filter="주일예배">주일예배</button><button aria-pressed="false" data-filter="주일오후예배">주일오후예배</button>
+   </div>
+   <button class="more" aria-expanded="false" aria-controls="list"><span>전체보기</span><b aria-hidden="true"></b></button>
+  </div>
+  <div id="list" class="grid" aria-live="polite"></div>
+  <noscript><a href="https://www.youtube.com/channel/UCbvEn290SZtXfgBwtXbTUgA/videos">유튜브에서 설교 영상 보기</a></noscript>
+ </section>
+ <div class="pale">
+ <section id="about" class="wrap about split">
+  <img loading="lazy" src="./assets/bible.webp" width="1080" height="720" alt="아침 햇살 아래 펼쳐진 성경과 나무 십자가">
+  <div>
+   <p class="kicker">교회소개</p>
+   <h2>말씀을 듣고, 말씀대로<br>살아가는 믿음으로</h2>
+   <p>성서산성교회는 대구 달서구 이곡동에 있는 대한예수교장로회(통합) 소속 교회입니다.</p>
+   <p>성경을 처음 펼치는 분도, 오랜만에 예배의 자리를 찾는 분도 환영합니다. 함께 예배드리고, 이웃과 식탁을 나누며 예수님의 사랑을 실천합니다.</p>
+   <p class="pastor">담임목사 <strong>노병우</strong></p>
+  </div>
+ </section>
+ </div>
+ <div class="wrap schedule split">
+  <section id="worship">
+   <p class="kicker" lang="en">WORSHIP</p><h2>예배 안내</h2>
+   <dl>
+    <div><dt>주일예배</dt><dd>주일 오전 11시</dd></div>
+    <div><dt>주일오후예배</dt><dd>주일 오후 2시</dd></div>
+    <div><dt>새벽기도회</dt><dd>월~토 오전 5시 30분</dd></div>
+   </dl>
+  </section>
+  <section id="community">
+   <p class="kicker" lang="en">COMMUNITY</p><h2>교회 소식</h2>
+   <details open><summary>토요일 사랑 나눔 마당</summary><p>매주 토요일 오전 11시부터 이웃과 함께하는 나눔 마당이 열립니다. 점심은 무료로 준비합니다.</p></details>
+   <details><summary>토요 축구교실</summary><p>매주 토요일 오전 11시에 함께 공을 차며 이웃을 만나요. 참여 방법과 당일 일정은 <a href="tel:0535640088">교회 대표전화</a>로 문의해 주세요.</p></details>
+   <details><summary>온라인으로 말씀 나누기</summary><p>주일 설교와 짧은 묵상 영상을 <a target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCbvEn290SZtXfgBwtXbTUgA/shorts">교회 유튜브 채널</a>에서 만나 보세요.</p></details>
+  </section>
+ </div>
+ <section id="visit" class="pale">
+  <div class="wrap visit">
+   <div>
+    <h2>오시는 길</h2>
+    <div class="address"><svg class="icon"><use href="#pin"/></svg><span id="address">대구광역시 달서구 선원로23북길 11</span><button id="copy-address" type="button" aria-label="주소 복사"><svg class="icon"><use href="#copy"/></svg><span aria-live="polite">복사</span></button></div>
+    <a class="phone" href="tel:0535640088"><svg class="icon"><use href="#call"/></svg>053-564-0088</a>
+   </div>
+   <div class="maps">
+    <a class="btn primary" href="https://map.naver.com/p/search/대구%20달서구%20성서산성교회" rel="noopener" target="_blank">네이버 지도</a>
+    <a class="btn light" href="https://map.kakao.com/link/search/대구%20달서구%20성서산성교회" rel="noopener" target="_blank">카카오맵</a>
+    <a class="btn light" href="https://www.google.com/maps/place/성서산성교회/data=!4m2!3m1!1s0x0:0xb7cb16ab3d85526c" rel="noopener" target="_blank">구글 지도</a>
+   </div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><span>대한예수교장로회(통합) <strong>성서산성교회</strong></span><a href="#home">맨 위로</a></div></footer>
+<dialog id="player" aria-labelledby="video-title">
+ <div class="video-head"><h2 id="video-title"></h2><button id="close" aria-label="영상 닫기">×</button></div>
+ <div id="screen"></div>
+ <div class="video-foot"><span id="video-info"></span><a id="watch" rel="noopener" target="_blank"><svg class="icon"><use href="#youtube"/></svg>유튜브에서 보기</a></div>
+</dialog>
+</body>
+</html>
